@@ -1,10 +1,10 @@
-# Hi, I'm Ayush Rana 👋
+![Ayush Rana — Backend engineering and applied AI](./assets/ayush-banner.svg)
 
 I'm a computer science student at Chandigarh University, graduating in 2027. I build full-stack applications and work mostly on the backend. I'm looking for software engineering and forward deployed engineering internships.
 
 [LinkedIn](https://www.linkedin.com/in/ayush-rana-6103a7289/) · [LeetCode](https://leetcode.com/u/ayush872005/) · [Codolio](https://codolio.com/profile/ayush2578) · [GitHub activity](https://github.com/ayush872005?tab=overview#year-list-container)
 
-## Selected projects
+## 🚀 Selected projects
 
 ### [LocalFixr](https://github.com/ayush872005/LocalFixr) · [Live demo](http://localfixr.site/)
 
@@ -32,7 +32,7 @@ A React dashboard backed by FastAPI that flags unusual login and request activit
 
 - [HomeValue](https://github.com/ayush872005/House-Price-predictor-) · [Live demo](https://homevalue-ayush872005.streamlit.app/) — A Streamlit app that estimates house prices from five property features and explains the limits of each estimate.
 
-## Tools I use
+## 🛠️ Tools I use
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -45,6 +45,6 @@ A React dashboard backed by FastAPI that flags unusual login and request activit
 
 **Development** · Git, GitHub Actions, Docker, Postman
 
-## Problem solving
+## 🧩 Problem solving
 
 I've solved **400+ problems on LeetCode**, earned a **5-star HackerRank Algorithms rating** and finished **runner-up in a university hackathon**.
