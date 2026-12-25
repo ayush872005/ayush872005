@@ -12,6 +12,14 @@ A marketplace where customers can book nearby professionals, chat with them and 
 
 One design decision I care about is who can see a provider’s location. The [Socket.IO server](https://github.com/ayush872005/LocalFixr/blob/main/server/server.js) checks booking membership before admitting users to tracking rooms. Only the assigned provider can send location updates. [View the access and coordinate tests](https://github.com/ayush872005/LocalFixr/blob/main/server/utils/bookingAccess.test.js).
 
+### SkillTrack · [Live demo](https://skilltrack-delta.vercel.app/)
+
+A coding interview practice platform where students can work through problems, run solutions and track progress on leaderboards.
+
+SkillTrack uses LeetCode’s GraphQL API for problem data and Judge0 for code execution. It generates language-specific driver code and caches results in Redis for 24 hours to reduce repeated API calls.
+
+**Built with** Next.js, Node.js, MongoDB, Redis and Clerk.
+
 ### [Sentinel AI](https://github.com/ayush872005/Sentinel-AI)
 
 A disaster-response simulator with separate views for coordinators, field responders and citizens. Explore how [A* routing](https://github.com/ayush872005/Sentinel-AI/blob/main/js/ai/astar.js) and [Monte Carlo simulation](https://github.com/ayush872005/Sentinel-AI/blob/main/js/ai/monte-carlo.js) support decisions as conditions change.
@@ -22,7 +30,6 @@ A React dashboard backed by FastAPI that flags unusual login and request activit
 
 ### More projects
 
-- [SkillTrack](https://skilltrack-delta.vercel.app/) — Coding interview practice with Judge0, LeetCode GraphQL and Redis caching.
 - [HomeValue](https://github.com/ayush872005/House-Price-predictor-) · [Live demo](https://homevalue-ayush872005.streamlit.app/) — A Streamlit app that estimates house prices from five property features and explains the limits of each estimate.
 
 ## Tools I use
