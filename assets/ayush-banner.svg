@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 206" width="1000" height="206" role="img" aria-label="Ayush Rana — Backend engineering and applied AI">
+<defs><linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#09162c"/><stop offset="1" stop-color="#15385b"/></linearGradient><linearGradient id="line"><stop stop-color="#51e1c4"/><stop offset="1" stop-color="#7abaff"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="#a5d1ef" opacity=".19"/></pattern></defs>
+<rect width="1000" height="206" rx="18" fill="url(#sky)"/><rect x="550" width="440" height="205" fill="url(#dots)"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="44" y="100" font-size="66" font-weight="700" letter-spacing="-2" fill="#f3f8ff">Ayush Rana</text><text x="47" y="148" font-size="25" fill="#80ebd6">Backend engineering &amp; applied AI</text></g>
+<g fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M598 48h64l53 55h143l50-54h51M580 159h81l54-56M858 103l50 56h48"/><path d="M656 103h266" opacity=".5"/>
+<circle cx="598" cy="48" r="7" fill="#122945"/><circle cx="580" cy="159" r="7" fill="#122945"/><circle cx="959" cy="49" r="7" fill="#122945"/><circle cx="956" cy="159" r="7" fill="#122945"/><circle cx="656" cy="103" r="7" fill="#122945"/><circle cx="922" cy="103" r="7" fill="#122945"/>
+<path d="M786 22l72 40v82l-72 40-71-40V62Z" fill="#102442"/><path d="M762 81l-22 22 22 22m49-44 22 22-22 22m-16-53-18 62" stroke-width="6"/></g></svg>
